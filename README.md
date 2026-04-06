@@ -1,4 +1,4 @@
-# LIT Hackathon - Innovation Hub 2026 (06-04-2026)
+# LIT Hackathon - 2026 (06-04-2026)
 
 ## Overview
 
