@@ -1,0 +1,11 @@
+{
+  "dataset_keys": [
+    "owid_co2",
+    "sp500_constituents"
+  ],
+  "discipline": "MBA",
+  "family": "mba_esg",
+  "problem_code": "MBA_P4",
+  "requires_verilog": false,
+  "title": "ESG-Integrated Portfolio Construction"
+}

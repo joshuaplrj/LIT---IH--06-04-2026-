@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "sp500_constituents"
+  ],
+  "discipline": "Cyber",
+  "family": "did_revocation",
+  "problem_code": "Cyber_P5",
+  "requires_verilog": false,
+  "title": "Decentralized Identity Credential Revocation Without Ledger Scanning"
+}

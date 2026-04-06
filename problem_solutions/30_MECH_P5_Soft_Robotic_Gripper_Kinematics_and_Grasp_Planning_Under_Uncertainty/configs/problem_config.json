@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "energy_complete"
+  ],
+  "discipline": "MECH",
+  "family": "gripper",
+  "problem_code": "MECH_P5",
+  "requires_verilog": false,
+  "title": "Soft Robotic Gripper Kinematics and Grasp Planning"
+}

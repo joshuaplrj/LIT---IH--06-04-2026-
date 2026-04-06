@@ -1,0 +1,19 @@
+{
+  "dataset_keys": [
+    "owid_co2",
+    "sp500_constituents"
+  ],
+  "family": "mba_esg",
+  "metrics": {
+    "cols": 79,
+    "countries": 247,
+    "rows": 50411,
+    "top10_avg": 16227.411635714283
+  },
+  "problem_code": "MBA_P4",
+  "title": "ESG-Integrated Portfolio Construction",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

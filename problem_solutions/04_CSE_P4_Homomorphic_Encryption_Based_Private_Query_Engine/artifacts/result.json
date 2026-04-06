@@ -1,0 +1,16 @@
+{
+  "dataset_keys": [
+    "heart_cleveland"
+  ],
+  "family": "homomorphic",
+  "metrics": {
+    "cols": 14,
+    "rows": 297
+  },
+  "problem_code": "CSE_P4",
+  "title": "Homomorphic Encryption-Based Private Query Engine",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

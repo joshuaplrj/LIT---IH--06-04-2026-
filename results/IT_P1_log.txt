@@ -1,0 +1,23 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "metro_traffic"
+  ],
+  "family": "cloud_cost",
+  "metrics": {
+    "anomaly_count": 41,
+    "cols": 2,
+    "mean_value": 43.11037160218254,
+    "rows": 4032
+  },
+  "problem_code": "IT_P1",
+  "title": "Self-Optimizing Cloud Cost Governance Platform",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 1.13s

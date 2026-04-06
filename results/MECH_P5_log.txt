@@ -1,0 +1,23 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "energy_complete"
+  ],
+  "family": "gripper",
+  "metrics": {
+    "cols": 29,
+    "mae": 32.702210539650366,
+    "rmse": 68.21509947601538,
+    "rows": 19735
+  },
+  "problem_code": "MECH_P5",
+  "title": "Soft Robotic Gripper Kinematics and Grasp Planning",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 1.99s

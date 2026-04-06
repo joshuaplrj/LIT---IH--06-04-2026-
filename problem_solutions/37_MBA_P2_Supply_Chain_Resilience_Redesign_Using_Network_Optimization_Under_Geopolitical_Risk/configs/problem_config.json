@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "openflights_routes"
+  ],
+  "discipline": "MBA",
+  "family": "mba_supply_chain",
+  "problem_code": "MBA_P2",
+  "requires_verilog": false,
+  "title": "Supply Chain Resilience Redesign"
+}

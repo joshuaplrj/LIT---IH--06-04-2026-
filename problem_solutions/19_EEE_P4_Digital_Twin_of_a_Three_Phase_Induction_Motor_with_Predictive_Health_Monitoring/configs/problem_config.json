@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "ai4i"
+  ],
+  "discipline": "EEE",
+  "family": "motor_twin",
+  "problem_code": "EEE_P4",
+  "requires_verilog": true,
+  "title": "Digital Twin of a Three-Phase Induction Motor"
+}

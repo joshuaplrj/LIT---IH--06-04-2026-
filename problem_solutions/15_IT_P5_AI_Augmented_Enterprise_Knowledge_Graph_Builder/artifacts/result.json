@@ -1,0 +1,18 @@
+{
+  "dataset_keys": [
+    "newsgroups_json"
+  ],
+  "family": "knowledge_graph",
+  "metrics": {
+    "accuracy": 0.0525,
+    "cols": 2,
+    "macro_f1": 0.05078540109845762,
+    "rows": 8000
+  },
+  "problem_code": "IT_P5",
+  "title": "AI-Augmented Enterprise Knowledge Graph Builder",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

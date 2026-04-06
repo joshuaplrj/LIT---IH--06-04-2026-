@@ -1,0 +1,19 @@
+{
+  "dataset_keys": [
+    "grid_stability"
+  ],
+  "family": "opf",
+  "metrics": {
+    "cols": 14,
+    "f1": 0.9457722950398355,
+    "rows": 10000,
+    "stability_acc": 0.9296666666666666
+  },
+  "problem_code": "EEE_P3",
+  "title": "Stochastic Optimal Power Flow with Renewable Uncertainty",
+  "verilog": {
+    "verilog_error": "[WinError 2] The system cannot find the file specified",
+    "verilog_required": 1,
+    "verilog_status": "fail"
+  }
+}

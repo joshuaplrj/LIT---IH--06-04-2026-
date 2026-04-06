@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "energy_complete"
+  ],
+  "discipline": "MECH",
+  "family": "pinn",
+  "problem_code": "MECH_P2",
+  "requires_verilog": false,
+  "title": "PINN for Turbulent Heat Transfer Prediction"
+}

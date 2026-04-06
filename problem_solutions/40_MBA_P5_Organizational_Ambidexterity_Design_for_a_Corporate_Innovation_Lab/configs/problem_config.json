@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "bank_zip"
+  ],
+  "discipline": "MBA",
+  "family": "mba_ambidexterity",
+  "problem_code": "MBA_P5",
+  "requires_verilog": false,
+  "title": "Organizational Ambidexterity Design"
+}

@@ -1,0 +1,11 @@
+{
+  "dataset_keys": [
+    "nsl_kdd_train",
+    "nsl_kdd_test"
+  ],
+  "discipline": "Cyber",
+  "family": "adversarial_ids",
+  "problem_code": "Cyber_P4",
+  "requires_verilog": false,
+  "title": "Adversarial ML Attack and Defense on an Intrusion Detection System"
+}

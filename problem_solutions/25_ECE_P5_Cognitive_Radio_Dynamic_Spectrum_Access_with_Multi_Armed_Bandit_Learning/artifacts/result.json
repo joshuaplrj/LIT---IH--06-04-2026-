@@ -1,0 +1,19 @@
+{
+  "dataset_keys": [
+    "wifi_localization"
+  ],
+  "family": "cognitive_radio",
+  "metrics": {
+    "classification_classes": 4,
+    "cols": 8,
+    "rows": 2000,
+    "snr_proxy": 4.365524451243601
+  },
+  "problem_code": "ECE_P5",
+  "title": "Cognitive Radio Dynamic Spectrum Access with Multi-Armed Bandit",
+  "verilog": {
+    "verilog_error": "[WinError 2] The system cannot find the file specified",
+    "verilog_required": 1,
+    "verilog_status": "fail"
+  }
+}

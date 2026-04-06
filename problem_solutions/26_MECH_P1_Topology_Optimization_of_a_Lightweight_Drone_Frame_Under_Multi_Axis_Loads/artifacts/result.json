@@ -1,0 +1,18 @@
+{
+  "dataset_keys": [
+    "concrete_data"
+  ],
+  "family": "topology",
+  "metrics": {
+    "cols": 9,
+    "rows": 1030,
+    "stress_proxy_mae": 8.214899392828647,
+    "weight_reduction_pct": 20.827083782811936
+  },
+  "problem_code": "MECH_P1",
+  "title": "Topology Optimization of a Lightweight Drone Frame",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

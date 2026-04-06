@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "bank_zip"
+  ],
+  "discipline": "MBA",
+  "family": "mba_disruption",
+  "problem_code": "MBA_P1",
+  "requires_verilog": false,
+  "title": "AI Disruption Strategy"
+}

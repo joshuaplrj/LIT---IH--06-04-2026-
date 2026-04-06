@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "heart_cleveland"
+  ],
+  "discipline": "AIDS",
+  "family": "causal",
+  "problem_code": "AIDS_P1",
+  "requires_verilog": false,
+  "title": "Causal Inference Engine for Spurious Correlation Detection"
+}

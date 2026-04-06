@@ -1,0 +1,24 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "bank_zip"
+  ],
+  "family": "mba_pricing",
+  "metrics": {
+    "accuracy": 0.9076351411129788,
+    "cols": 17,
+    "expected_conversion_rate": 0.11648333284182173,
+    "f1": 0.5070821529745042,
+    "rows": 45211
+  },
+  "problem_code": "MBA_P3",
+  "title": "Dynamic Pricing Strategy for SaaS Launch",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 2.48s

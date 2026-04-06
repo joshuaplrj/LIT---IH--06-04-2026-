@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "wifi_localization"
+  ],
+  "discipline": "EEE",
+  "family": "wpt",
+  "problem_code": "EEE_P5",
+  "requires_verilog": true,
+  "title": "Wireless Power Transfer System with Foreign Object Detection"
+}

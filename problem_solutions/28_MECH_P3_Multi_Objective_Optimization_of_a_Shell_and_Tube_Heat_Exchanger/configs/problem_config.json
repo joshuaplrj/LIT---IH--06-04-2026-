@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "enb2012"
+  ],
+  "discipline": "MECH",
+  "family": "heat_exchanger",
+  "problem_code": "MECH_P3",
+  "requires_verilog": false,
+  "title": "Multi-Objective Optimization of Shell-and-Tube Heat Exchanger"
+}

@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "metro_traffic"
+  ],
+  "discipline": "IT",
+  "family": "replication",
+  "problem_code": "IT_P4",
+  "requires_verilog": false,
+  "title": "Resilient Multi-Region Data Replication Engine with Consistency Guarantees"
+}

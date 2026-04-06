@@ -1,0 +1,23 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "enb2012"
+  ],
+  "family": "heat_exchanger",
+  "metrics": {
+    "cols": 10,
+    "objective_heat": 24.58776041666667,
+    "r2_proxy": 0.9586058540053854,
+    "rows": 768
+  },
+  "problem_code": "MECH_P3",
+  "title": "Multi-Objective Optimization of Shell-and-Tube Heat Exchanger",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 2.09s

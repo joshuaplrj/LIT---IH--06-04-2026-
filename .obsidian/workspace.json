@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "9a30733da61738d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "641b895ca810ab9b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9d63a1735631095",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Judges_Evaluation_Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Judges_Evaluation_Guide"
+            }
+          },
+          {
+            "id": "8d0be6c2a643b06f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evaluation rules and methods (for AI reference).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Evaluation rules and methods (for AI reference)"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dfd69a513ec048c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "9e8260d904a356c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d4eb92e1eac4cf4e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e58b02d72e42f8c6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "34df8354326c55fa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "67a7c1d8dd07be18",
+    "type": "split",
+    "children": [
+      {
+        "id": "110d31ec4cdb2920",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ef76ccb1a3153ec",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Evaluation rules and methods (for AI reference).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Evaluation rules and methods (for AI reference)"
+            }
+          },
+          {
+            "id": "5d8631af67745e97",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Evaluation rules and methods (for AI reference).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Evaluation rules and methods (for AI reference)"
+            }
+          },
+          {
+            "id": "d36192ad90557f25",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "65c0c1bc8b6ec418",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "51a2123ffb64cd56",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Evaluation rules and methods (for AI reference).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Evaluation rules and methods (for AI reference)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "8d0be6c2a643b06f",
+  "lastOpenFiles": [
+    "~$dges_Evaluation_Guide.docx",
+    "Judges_Evaluation_Guide.docx",
+    "Judges_Evaluation_Guide.md",
+    "Evaluation rules and methods (for AI reference).md",
+    "Judges_Solution_and_Evaluation_Guide.md"
+  ]
+}

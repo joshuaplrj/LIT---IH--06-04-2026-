@@ -1,0 +1,19 @@
+{
+  "dataset_keys": [
+    "bank_zip"
+  ],
+  "family": "mba_ambidexterity",
+  "metrics": {
+    "accuracy": 0.9076351411129788,
+    "cols": 17,
+    "f1": 0.5070821529745042,
+    "portfolio_roi_mean": -0.28732194992479876,
+    "rows": 45211
+  },
+  "problem_code": "MBA_P5",
+  "title": "Organizational Ambidexterity Design",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

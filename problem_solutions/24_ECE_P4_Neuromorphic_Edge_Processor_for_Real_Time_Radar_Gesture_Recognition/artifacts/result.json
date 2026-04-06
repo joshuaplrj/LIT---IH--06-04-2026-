@@ -1,0 +1,21 @@
+{
+  "dataset_keys": [
+    "meld_train",
+    "meld_dev",
+    "meld_test"
+  ],
+  "family": "neuromorphic",
+  "metrics": {
+    "accuracy": 0.46546546546546547,
+    "cols": 11,
+    "macro_f1": 0.10130015027365782,
+    "rows": 9989
+  },
+  "problem_code": "ECE_P4",
+  "title": "Neuromorphic Edge Processor for Real-Time Radar Gesture Recognition",
+  "verilog": {
+    "verilog_error": "[WinError 2] The system cannot find the file specified",
+    "verilog_required": 1,
+    "verilog_status": "fail"
+  }
+}

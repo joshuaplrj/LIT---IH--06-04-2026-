@@ -1,0 +1,23 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "student_zip"
+  ],
+  "family": "adaptive_learning",
+  "metrics": {
+    "accuracy": 0.8888888888888888,
+    "cols": 33,
+    "f1": 0.9133858267716536,
+    "rows": 395
+  },
+  "problem_code": "AIDS_P4",
+  "title": "RL Personalized Adaptive Learning System",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 2.19s

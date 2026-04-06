@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "metro_traffic"
+  ],
+  "discipline": "CSE",
+  "family": "scheduler",
+  "problem_code": "CSE_P1",
+  "requires_verilog": false,
+  "title": "Adaptive Distributed Graph Neural Network Scheduler"
+}

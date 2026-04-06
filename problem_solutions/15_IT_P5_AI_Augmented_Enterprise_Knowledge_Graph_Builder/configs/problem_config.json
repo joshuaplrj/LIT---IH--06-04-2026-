@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "newsgroups_json"
+  ],
+  "discipline": "IT",
+  "family": "knowledge_graph",
+  "problem_code": "IT_P5",
+  "requires_verilog": false,
+  "title": "AI-Augmented Enterprise Knowledge Graph Builder"
+}

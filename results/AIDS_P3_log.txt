@@ -1,0 +1,25 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "meld_train",
+    "meld_dev",
+    "meld_test"
+  ],
+  "family": "emotion",
+  "metrics": {
+    "accuracy": 0.46546546546546547,
+    "cols": 11,
+    "macro_f1": 0.10130015027365782,
+    "rows": 9989
+  },
+  "problem_code": "AIDS_P3",
+  "title": "Multimodal Emotion Recognition with Cross-Modal Attention",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 1.97s

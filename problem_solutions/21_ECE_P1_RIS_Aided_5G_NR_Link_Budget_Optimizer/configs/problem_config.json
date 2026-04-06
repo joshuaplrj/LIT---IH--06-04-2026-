@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "wifi_localization"
+  ],
+  "discipline": "ECE",
+  "family": "ris",
+  "problem_code": "ECE_P1",
+  "requires_verilog": true,
+  "title": "RIS-Aided 5G NR Link Budget Optimizer"
+}

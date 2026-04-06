@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "ai4i"
+  ],
+  "discipline": "IT",
+  "family": "federated",
+  "problem_code": "IT_P2",
+  "requires_verilog": false,
+  "title": "Federated Learning Platform for Cross-Organizational Analytics"
+}

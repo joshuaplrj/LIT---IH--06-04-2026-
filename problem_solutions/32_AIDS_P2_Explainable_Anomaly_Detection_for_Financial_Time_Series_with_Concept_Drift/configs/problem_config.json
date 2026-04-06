@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "metro_traffic"
+  ],
+  "discipline": "AIDS",
+  "family": "anomaly_drift",
+  "problem_code": "AIDS_P2",
+  "requires_verilog": false,
+  "title": "Explainable Anomaly Detection with Concept Drift"
+}

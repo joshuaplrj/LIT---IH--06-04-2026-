@@ -1,0 +1,23 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "ai4i"
+  ],
+  "family": "cnc_twin",
+  "metrics": {
+    "accuracy": 0.9992,
+    "cols": 14,
+    "f1": 0.9880952380952381,
+    "rows": 10000
+  },
+  "problem_code": "MECH_P4",
+  "title": "Digital Twin-Driven Predictive Maintenance for CNC Milling",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 1.82s

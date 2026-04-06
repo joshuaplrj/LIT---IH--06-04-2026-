@@ -1,0 +1,20 @@
+{
+  "dataset_keys": [
+    "nsl_kdd_train",
+    "nsl_kdd_test"
+  ],
+  "family": "rootkit_hpc",
+  "metrics": {
+    "accuracy": 0.9963333333333333,
+    "cols": 43,
+    "f1": 0.9960531036957302,
+    "fpr": 0.0024922118380062306,
+    "rows": 12000
+  },
+  "problem_code": "Cyber_P2",
+  "title": "Firmware Rootkit Detection via Hardware Performance Counter Analysis",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

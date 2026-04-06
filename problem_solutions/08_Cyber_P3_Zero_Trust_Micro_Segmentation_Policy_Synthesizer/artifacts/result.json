@@ -1,0 +1,19 @@
+{
+  "dataset_keys": [
+    "openflights_routes"
+  ],
+  "family": "zero_trust",
+  "metrics": {
+    "avg_degree": 17.460526315789473,
+    "cols": 9,
+    "edges": 14597,
+    "nodes": 1672,
+    "rows": 67663
+  },
+  "problem_code": "Cyber_P3",
+  "title": "Zero-Trust Micro-Segmentation Policy Synthesizer",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

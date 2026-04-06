@@ -1,0 +1,2 @@
+rows,cols,credentials,revoked_batch,verify_time_o1_ms_proxy,privacy_leak_score
+503,8,503,25,0.02,0.0

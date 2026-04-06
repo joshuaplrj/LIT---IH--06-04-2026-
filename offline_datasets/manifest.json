@@ -1,0 +1,188 @@
+{
+  "ai4i": {
+    "downloaded_at_epoch": 1775482304.1130495,
+    "path": "maintenance/ai4i2020.csv",
+    "sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+    "size_bytes": 522048,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00601/ai4i2020.csv"
+  },
+  "bank_zip": {
+    "downloaded_at_epoch": 1775482292.0315666,
+    "extracted_files": [
+      "business/bank/bank-full.csv",
+      "business/bank/bank-names.txt",
+      "business/bank/bank.csv"
+    ],
+    "path": "business/bank.zip",
+    "sha256": "99d7e8eb12401ed278b793984423915411ea8df099e1795f9fefe254f513fe5e",
+    "size_bytes": 579043,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00222/bank.zip"
+  },
+  "cisa_kev": {
+    "downloaded_at_epoch": 1775482280.263269,
+    "path": "security/cisa_kev.json",
+    "sha256": "1afe6f4cc0f83ab7a1d3af424b3288cb649c9f52c2256c48e0cc2ec96814d31f",
+    "size_bytes": 1433957,
+    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+  },
+  "concrete_data": {
+    "downloaded_at_epoch": 1775482302.3317387,
+    "path": "materials/Concrete_Data.xls",
+    "sha256": "710076c66b9ca3f8050e7942f3dcbdbe04013534daeb0077ffd3079a52d8e0c4",
+    "size_bytes": 124928,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/concrete/compressive/Concrete_Data.xls"
+  },
+  "enb2012": {
+    "downloaded_at_epoch": 1775482300.9197514,
+    "path": "energy/ENB2012_data.xlsx",
+    "sha256": "0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4",
+    "size_bytes": 76189,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00242/ENB2012_data.xlsx"
+  },
+  "energy_complete": {
+    "downloaded_at_epoch": 1775482299.746721,
+    "path": "energy/energydata_complete.csv",
+    "sha256": "2820bf712ad0275cb18b85a05250926100d8e65ebb9f4d2d016ca91ea152a25d",
+    "size_bytes": 11979363,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00374/energydata_complete.csv"
+  },
+  "grid_stability": {
+    "downloaded_at_epoch": 1775482307.2129765,
+    "path": "power/Data_for_UCI_named.csv",
+    "sha256": "7afc3154fed9cd65258b3403b60381fe6b0d832bf817a1ea4866395d05a84a83",
+    "size_bytes": 2417871,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00471/Data_for_UCI_named.csv"
+  },
+  "heart_cleveland": {
+    "downloaded_at_epoch": 1775482274.523425,
+    "path": "health/processed.cleveland.data",
+    "sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+    "size_bytes": 18461,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data"
+  },
+  "jobshop_orlib_1": {
+    "downloaded_at_epoch": 1775482277.0266325,
+    "path": "optimization/jobshop1.txt",
+    "sha256": "7f36d103332f94cfdeb76358e40927a57cfa7a426ebeaabd4de666350c69f028",
+    "size_bytes": 122472,
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop1.txt"
+  },
+  "jobshop_orlib_2": {
+    "downloaded_at_epoch": 1775482277.7001662,
+    "path": "optimization/jobshop2.txt",
+    "sha256": "7097aaf4d4cbccdf872a686f4936f2f5243e4c156ca82ba40e47ba7fbcb4340c",
+    "size_bytes": 14554,
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop2.txt"
+  },
+  "meld_dev": {
+    "downloaded_at_epoch": 1775482309.249285,
+    "path": "emotion/meld_dev.csv",
+    "sha256": "2e89c6f8aa182d6f62f8c6331aece905ac7273ca4999660bfb5213e1d0370c1c",
+    "size_bytes": 121640,
+    "url": "https://raw.githubusercontent.com/declare-lab/MELD/master/data/MELD/dev_sent_emo.csv"
+  },
+  "meld_test": {
+    "downloaded_at_epoch": 1775482309.6315901,
+    "path": "emotion/meld_test.csv",
+    "sha256": "8d37103938f7067600839fe29d5a114a6cd1bcdafb75bec101e06464c5006888",
+    "size_bytes": 294526,
+    "url": "https://raw.githubusercontent.com/declare-lab/MELD/master/data/MELD/test_sent_emo.csv"
+  },
+  "meld_train": {
+    "downloaded_at_epoch": 1775482308.8653982,
+    "path": "emotion/meld_train.csv",
+    "sha256": "d2fa2d6529cf03cac2989efec05c9b27d8fd2f4c8fc5974c7ae88aa537fa02db",
+    "size_bytes": 1119290,
+    "url": "https://raw.githubusercontent.com/declare-lab/MELD/master/data/MELD/train_sent_emo.csv"
+  },
+  "metro_traffic": {
+    "downloaded_at_epoch": 1775482279.6724758,
+    "path": "timeseries/metro_traffic.csv.gz",
+    "sha256": "0b3679ac15173f79c6dc6c5ef8a0798d806fa5c5d7f05c84a5fa711bd1b05f07",
+    "size_bytes": 405373,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00492/Metro_Interstate_Traffic_Volume.csv.gz"
+  },
+  "nab_ec2_cpu": {
+    "downloaded_at_epoch": 1775482278.0756803,
+    "path": "timeseries/nab_ec2_cpu.csv",
+    "sha256": "01613e6f632d067f11a5dfd40a188b0789752b388d9bc77a398bd06333878a76",
+    "size_bytes": 119229,
+    "url": "https://raw.githubusercontent.com/numenta/NAB/master/data/realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv"
+  },
+  "newsgroups_json": {
+    "downloaded_at_epoch": 1775482289.883061,
+    "path": "nlp/newsgroups.json",
+    "sha256": "0af3dcd8f70ba13e1c34725c2c462af153e3060b8d4131b6ddd21c5650393d9b",
+    "size_bytes": 23237087,
+    "url": "https://raw.githubusercontent.com/selva86/datasets/master/newsgroups.json"
+  },
+  "nsl_kdd_test": {
+    "downloaded_at_epoch": 1775482284.876849,
+    "path": "security/KDDTest+.txt",
+    "sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+    "size_bytes": 3441513,
+    "url": "https://raw.githubusercontent.com/defcom17/NSL_KDD/master/KDDTest%2B.txt"
+  },
+  "nsl_kdd_train": {
+    "downloaded_at_epoch": 1775482284.2899795,
+    "path": "security/KDDTrain+.txt",
+    "sha256": "1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95",
+    "size_bytes": 19109424,
+    "url": "https://raw.githubusercontent.com/defcom17/NSL_KDD/master/KDDTrain%2B.txt"
+  },
+  "openflights_routes": {
+    "downloaded_at_epoch": 1775482314.6696286,
+    "path": "graphs/openflights_routes.dat",
+    "sha256": "bd373706238134f619c624c606dccc74c05c2582a977c489c81de501735f2390",
+    "size_bytes": 2377148,
+    "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
+  },
+  "owid_co2": {
+    "downloaded_at_epoch": 1775482313.8027773,
+    "path": "esg/owid-co2-data.csv",
+    "sha256": "5f36ddd3ec7799f30d0223d0b447b512b17f7e7e1652cd9c10890eb8bc4eaaed",
+    "size_bytes": 14331624,
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv"
+  },
+  "sp500_constituents": {
+    "downloaded_at_epoch": 1775482314.162624,
+    "path": "esg/sp500_constituents.csv",
+    "sha256": "d539a328cc4034a7546e23a15a4c184f6638e1c84813e809f3156a847842202b",
+    "size_bytes": 53674,
+    "url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/master/data/constituents.csv"
+  },
+  "student_zip": {
+    "downloaded_at_epoch": 1775482293.0057087,
+    "extracted_files": [
+      "education/student/student-mat.csv",
+      "education/student/student-merge.R",
+      "education/student/student-por.csv",
+      "education/student/student.txt"
+    ],
+    "path": "education/student.zip",
+    "sha256": "4f671ae4598c20bb4e64de0f65931c98a609a52e383604e2601bd8f7e3822427",
+    "size_bytes": 20478,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00320/student.zip"
+  },
+  "wifi_localization": {
+    "downloaded_at_epoch": 1775482308.4321582,
+    "path": "wireless/wifi_localization.txt",
+    "sha256": "2ae62faa28071e47b875d6bb64175238574a8d1366d1b64ab355bc1c87220294",
+    "size_bytes": 62000,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00422/wifi_localization.txt"
+  },
+  "wine_red": {
+    "downloaded_at_epoch": 1775482294.1760447,
+    "path": "quality/winequality-red.csv",
+    "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "size_bytes": 84199,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-red.csv"
+  },
+  "wine_white": {
+    "downloaded_at_epoch": 1775482295.8497958,
+    "path": "quality/winequality-white.csv",
+    "sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836",
+    "size_bytes": 264426,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-white.csv"
+  }
+}

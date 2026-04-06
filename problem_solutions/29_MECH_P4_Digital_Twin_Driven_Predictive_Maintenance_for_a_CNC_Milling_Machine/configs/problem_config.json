@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "ai4i"
+  ],
+  "discipline": "MECH",
+  "family": "cnc_twin",
+  "problem_code": "MECH_P4",
+  "requires_verilog": false,
+  "title": "Digital Twin-Driven Predictive Maintenance for CNC Milling"
+}

@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "energy_complete"
+  ],
+  "discipline": "EEE",
+  "family": "converter",
+  "problem_code": "EEE_P2",
+  "requires_verilog": true,
+  "title": "GaN-Based Bidirectional DC-DC Converter for V2G"
+}

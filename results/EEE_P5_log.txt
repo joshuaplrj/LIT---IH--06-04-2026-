@@ -1,0 +1,24 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "wifi_localization"
+  ],
+  "family": "wpt",
+  "metrics": {
+    "classification_classes": 4,
+    "cols": 8,
+    "rows": 2000,
+    "snr_proxy": 4.365524451243601
+  },
+  "problem_code": "EEE_P5",
+  "title": "Wireless Power Transfer System with Foreign Object Detection",
+  "verilog": {
+    "verilog_error": "[WinError 2] The system cannot find the file specified",
+    "verilog_required": 1,
+    "verilog_status": "fail"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 0.80s

@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "wifi_localization"
+  ],
+  "discipline": "ECE",
+  "family": "cognitive_radio",
+  "problem_code": "ECE_P5",
+  "requires_verilog": true,
+  "title": "Cognitive Radio Dynamic Spectrum Access with Multi-Armed Bandit"
+}

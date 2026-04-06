@@ -1,0 +1,18 @@
+{
+  "dataset_keys": [
+    "ai4i"
+  ],
+  "family": "federated",
+  "metrics": {
+    "accuracy": 0.9992,
+    "cols": 14,
+    "f1": 0.9880952380952381,
+    "rows": 10000
+  },
+  "problem_code": "IT_P2",
+  "title": "Federated Learning Platform for Cross-Organizational Analytics",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

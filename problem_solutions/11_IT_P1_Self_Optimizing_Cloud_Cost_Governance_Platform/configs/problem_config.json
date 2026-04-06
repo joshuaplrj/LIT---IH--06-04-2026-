@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "metro_traffic"
+  ],
+  "discipline": "IT",
+  "family": "cloud_cost",
+  "problem_code": "IT_P1",
+  "requires_verilog": false,
+  "title": "Self-Optimizing Cloud Cost Governance Platform"
+}

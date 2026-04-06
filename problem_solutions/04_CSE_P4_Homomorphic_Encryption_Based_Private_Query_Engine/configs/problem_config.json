@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "heart_cleveland"
+  ],
+  "discipline": "CSE",
+  "family": "homomorphic",
+  "problem_code": "CSE_P4",
+  "requires_verilog": false,
+  "title": "Homomorphic Encryption-Based Private Query Engine"
+}

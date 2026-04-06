@@ -1,0 +1,18 @@
+{
+  "dataset_keys": [
+    "energy_complete"
+  ],
+  "family": "pinn",
+  "metrics": {
+    "cols": 29,
+    "mae": 32.702210539650366,
+    "rmse": 68.21509947601538,
+    "rows": 19735
+  },
+  "problem_code": "MECH_P2",
+  "title": "PINN for Turbulent Heat Transfer Prediction",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}

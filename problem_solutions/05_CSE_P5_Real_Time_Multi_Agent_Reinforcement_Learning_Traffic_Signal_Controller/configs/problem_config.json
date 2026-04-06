@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "metro_traffic"
+  ],
+  "discipline": "CSE",
+  "family": "traffic_marl",
+  "problem_code": "CSE_P5",
+  "requires_verilog": false,
+  "title": "Real-Time Multi-Agent Reinforcement Learning Traffic Signal Controller"
+}

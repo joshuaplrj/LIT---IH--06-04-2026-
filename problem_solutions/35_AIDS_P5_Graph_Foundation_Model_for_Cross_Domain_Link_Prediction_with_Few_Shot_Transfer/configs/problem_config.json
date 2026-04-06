@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "openflights_routes"
+  ],
+  "discipline": "AIDS",
+  "family": "graph_transfer",
+  "problem_code": "AIDS_P5",
+  "requires_verilog": false,
+  "title": "Graph Foundation Model for Cross-Domain Link Prediction"
+}

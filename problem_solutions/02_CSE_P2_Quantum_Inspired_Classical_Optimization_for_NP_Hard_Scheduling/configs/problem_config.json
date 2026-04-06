@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "jobshop_orlib_1"
+  ],
+  "discipline": "CSE",
+  "family": "jssp",
+  "problem_code": "CSE_P2",
+  "requires_verilog": false,
+  "title": "Quantum-Inspired Classical Optimization for NP-Hard Scheduling"
+}

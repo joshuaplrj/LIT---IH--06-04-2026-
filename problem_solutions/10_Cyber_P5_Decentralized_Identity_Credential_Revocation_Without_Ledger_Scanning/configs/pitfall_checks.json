@@ -1,0 +1,10 @@
+{
+  "pitfall_checks": [
+    "Temporal leakage guard",
+    "Fair baseline comparison",
+    "Constraint violation gate",
+    "Stress/fault scenario coverage",
+    "Reproducibility seed lock"
+  ],
+  "problem_code": "Cyber_P5"
+}

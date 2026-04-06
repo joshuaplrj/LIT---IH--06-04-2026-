@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "student_zip"
+  ],
+  "discipline": "AIDS",
+  "family": "adaptive_learning",
+  "problem_code": "AIDS_P4",
+  "requires_verilog": false,
+  "title": "RL Personalized Adaptive Learning System"
+}

@@ -1,0 +1,19 @@
+{
+  "dataset_keys": [
+    "energy_complete"
+  ],
+  "family": "converter",
+  "metrics": {
+    "cols": 29,
+    "mae": 32.702210539650366,
+    "rmse": 68.21509947601538,
+    "rows": 19735
+  },
+  "problem_code": "EEE_P2",
+  "title": "GaN-Based Bidirectional DC-DC Converter for V2G",
+  "verilog": {
+    "verilog_error": "[WinError 2] The system cannot find the file specified",
+    "verilog_required": 1,
+    "verilog_status": "fail"
+  }
+}

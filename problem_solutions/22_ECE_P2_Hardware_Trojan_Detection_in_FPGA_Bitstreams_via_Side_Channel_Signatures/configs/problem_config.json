@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "nsl_kdd_train"
+  ],
+  "discipline": "ECE",
+  "family": "trojan",
+  "problem_code": "ECE_P2",
+  "requires_verilog": true,
+  "title": "Hardware Trojan Detection in FPGA Bitstreams via Side-Channel"
+}

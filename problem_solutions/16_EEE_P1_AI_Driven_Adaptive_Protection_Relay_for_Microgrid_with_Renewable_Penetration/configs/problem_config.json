@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "grid_stability"
+  ],
+  "discipline": "EEE",
+  "family": "relay",
+  "problem_code": "EEE_P1",
+  "requires_verilog": true,
+  "title": "AI-Driven Adaptive Protection Relay for Microgrid"
+}

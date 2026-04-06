@@ -1,0 +1,12 @@
+{
+  "dataset_keys": [
+    "meld_train",
+    "meld_dev",
+    "meld_test"
+  ],
+  "discipline": "ECE",
+  "family": "neuromorphic",
+  "problem_code": "ECE_P4",
+  "requires_verilog": true,
+  "title": "Neuromorphic Edge Processor for Real-Time Radar Gesture Recognition"
+}

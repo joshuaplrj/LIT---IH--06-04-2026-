@@ -1,0 +1,23 @@
+RUN RC: 0
+{
+  "dataset_keys": [
+    "newsgroups_json"
+  ],
+  "family": "itsm_nlp",
+  "metrics": {
+    "accuracy": 0.0525,
+    "cols": 2,
+    "macro_f1": 0.05078540109845762,
+    "rows": 8000
+  },
+  "problem_code": "IT_P3",
+  "title": "Intelligent ITSM Ticket Router with Root Cause Clustering",
+  "verilog": {
+    "verilog_required": 0,
+    "verilog_status": "not_required"
+  }
+}
+
+TEST RC: 0
+..                                                                       [100%]
+2 passed in 0.95s

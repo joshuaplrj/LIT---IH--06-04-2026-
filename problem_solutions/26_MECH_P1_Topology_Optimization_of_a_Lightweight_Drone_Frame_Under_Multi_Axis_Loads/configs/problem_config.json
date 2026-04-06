@@ -1,0 +1,10 @@
+{
+  "dataset_keys": [
+    "concrete_data"
+  ],
+  "discipline": "MECH",
+  "family": "topology",
+  "problem_code": "MECH_P1",
+  "requires_verilog": false,
+  "title": "Topology Optimization of a Lightweight Drone Frame"
+}

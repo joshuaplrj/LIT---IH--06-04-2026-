@@ -1,0 +1,6 @@
+{
+  "cols": 4,
+  "machines": 6,
+  "makespan_greedy": 60,
+  "rows": 36
+}
